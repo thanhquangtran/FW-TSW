@@ -1,0 +1,14 @@
+*.egg-info/
+build/
+__pycache__/
+dist/
+wandb/
+Results_reduced/
+*.npy
+*.pt
+*.pth
+.venv/
+logs/
+npzfiles/
+saved/
+imgs/
